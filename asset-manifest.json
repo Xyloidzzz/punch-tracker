@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/punch-tracker/static/css/main.e6c13ad2.css",
+    "main.js": "/punch-tracker/static/js/main.b30fd726.js",
+    "static/js/453.1806c2d5.chunk.js": "/punch-tracker/static/js/453.1806c2d5.chunk.js",
+    "index.html": "/punch-tracker/index.html",
+    "main.e6c13ad2.css.map": "/punch-tracker/static/css/main.e6c13ad2.css.map",
+    "main.b30fd726.js.map": "/punch-tracker/static/js/main.b30fd726.js.map",
+    "453.1806c2d5.chunk.js.map": "/punch-tracker/static/js/453.1806c2d5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.b30fd726.js"
+  ]
+}
